@@ -1,0 +1,1 @@
+﻿namespace KnotBackend.shared.Resources;
